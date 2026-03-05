@@ -1,17 +1,19 @@
-# example
+# evolute_printer_flutter_example
 
-A new Flutter project.
+A simple example app demonstrating the usage of the `evolute_printer_flutter` plugin on Evolute handheld devices.
 
-## Getting Started
+## Setup
 
-This project is a starting point for a Flutter application.
+1. Follow the prerequisites in the [main package README](../README.md) to clone the package and place the Evolute SDK JAR in `android/libs/`.
 
-A few resources to get you started if this is your first Flutter project:
+2. Run on an Evolute handheld device:
+```bash
+flutter run
+```
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## What it demonstrates
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Connecting and disconnecting from the Evolute printer service
+- Printing a full valet parking ticket (text + logo image)
+- Printing a QR code ticket
+- Checking printer status

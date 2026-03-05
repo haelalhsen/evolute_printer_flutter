@@ -20,11 +20,3 @@ Contact Evolute or retrieve it from your existing Android project at:
    ```groovy
    implementation fileTree(dir: 'libs', include: ['*.jar'])
    ```
-
-## For package consumers:
-When adding `evolute_printer_flutter` to your Flutter app, you must also
-place the Evolute SDK JAR in your app's `android/app/libs/` directory
-and add to your app's `build.gradle`:
-```groovy
-implementation fileTree(dir: 'libs', include: ['*.jar'])
-```
