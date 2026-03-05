@@ -1,0 +1,24 @@
+name: evolute_printer_flutter_example
+description: Demonstrates evolute_printer_flutter plugin usage on Evolute handheld devices.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.3.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  evolute_printer_flutter:
+    path: ../
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png

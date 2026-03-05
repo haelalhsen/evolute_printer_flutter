@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+        On Android 11+ (API 30+), apps must explicitly declare which
+        external services they intend to query/bind to.
+        This declares the Evolute SDK printer service so bindService() works.
+    -->
+    <queries>
+        <package android:name="com.evolute.sdkservice" />
+    </queries>
+
+</manifest>

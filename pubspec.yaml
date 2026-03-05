@@ -1,0 +1,33 @@
+name: evolute_printer_flutter
+description: A Flutter plugin for Evolute handheld devices with integrated thermal printer. Supports text, image, and QR code printing via the Evolute SDK AIDL service.
+version: 0.0.1
+homepage: https://github.com/haelalhsen/evolute_printer_flutter
+repository: https://github.com/haelalhsen/evolute_printer_flutter
+issue_tracker: https://github.com/haelalhsen/evolute_printer_flutter/issues
+
+topics:
+  - printer
+  - thermal-printer
+  - evolute
+  - hardware
+  - android
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.3.0'
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.cassparking.evolute_printer_flutter
+        pluginClass: EvolutePrinterPlugin
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
